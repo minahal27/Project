@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact | Nexora Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="assets/favicon.png" />
+
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="Nexora Digital logo" class="logo"/>
+      <span>Nexora Digital</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <div class="nav-item-with-dropdown">
+        <a href="services.html">Services <span class="dropdown-arrow">▼</span></a>
+        <div class="nav-dropdown">
+          <a href="services.html">Web Design & Development</a>
+          <a href="seo.html">Search Engine Optimization</a>
+          <a href="ppc.html">Google Ads (PPC) Management</a>
+          <a href="smm.html">Social Media Marketing</a>
+          <a href="video.html">Video Editing & Production</a>
+          <a href="lmo.html">Local Map Optimization</a>
+        </div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#case-studies">Case Studies</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-pr small " href="contact.html">Get a Quote</a>
+    <button class="nav-toggle" aria-label="Open menu" onclick="toggleNav()">☰</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="hero-overlay">
+    <div class="hero-content">
+      <h1>We’d Love to Hear From You!</h1>
+      <p class="muted">At Nexora Digital, we believe in the power of collaboration and are here to help you achieve your digital marketing goals. Whether you have a question, need more information, or are ready to start your next project, our team is here to assist. We take pride in providing exceptional service and delivering results that drive success for your business.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.page-hero {
+  position: relative;
+  background: url("plan.jpg") center/cover no-repeat; /* replace with your image */
+  height: 70vh; /* adjust height as needed */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.page-hero .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8); /* transparent dark overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page-hero .hero-content {
+  position: relative;
+  z-index: 2;
+  color: #fff; /* make text white for contrast */
+}
+
+.page-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.page-hero p {
+  font-size: 1.2rem;
+  color: #ddd; /* slightly lighter text */
+  padding-left: 105px;
+  padding-right: 105px;
+}
+</style>
+
+
+<section class="container contact-grid">
+  <form class="card form" name="contact" method="post" action="#" onsubmit="return fakeSubmit(event)">
+    <div class="grid-2">
+      <div class="field">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required />
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" placeholder="+ ..." />
+      </div>
+      <div class="field">
+        <label for="service">Service</label>
+        <select id="service" name="service">
+          <option>Web Design & Development</option>
+          <option>SEO</option>
+          <option>Google Ads (PPC)</option>
+          <option>Social Media Marketing</option>
+          <option>Video Editing & Production</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label for="message">Project details</label>
+      <textarea id="message" name="message" rows="6" placeholder="Briefly describe your goals, timeline, and budget."></textarea>
+    </div>
+<div class="form-btn">
+      <button class="btn btn-primary" type="submit">Send Message</button>
+    </div>
+    
+  </form>
+
+  <aside class="card">
+    <h3>Contact</h3>
+    <ul class="list">
+      <li><strong>Email:</strong> nexoradigital20@gmail.com</li>
+      <li><strong>Phone:</strong> +92 316 0753829</li>
+      <li><strong>Hours:</strong> Mon–Sun · 9:00–18:00 PKT</li>
+    </ul>
+   <div class="map-container">
+  <div class="map-wrapper">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47365264.7733002!2d55.92130263769505!3d42.77975091163121!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38db52d2f8fd751f%3A0x46b7a1f7e614925c!2sPakistan!5e0!3m2!1sen!2s!4v1697037858899!5m2!1sen!2s" 
+      width="100%" 
+      height="200" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+  <p class="map-note tiny muted">Our office location in Pakistan</p>
+</div>
+
+<style>
+.map-container {
+  margin: 40px 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.map-wrapper {
+  position: relative;
+  width: 100%;
+  height: 200px;
+}
+
+.map-note {
+  text-align: center;
+  padding: 10px;
+  background: #f8fafc;
+  margin: 0;
+}
+</style>
+  </aside>
+</section>
+<section class="cta">
+  <div class="container cta-inner">
+    <h2>Ready to Start?</h2>
+    <p>Let’s turn your ideas into results — connect with us today and discover how Nexora Digital can accelerate your growth.</p>
+    <a class="btn btn-primary" href="contact.html">Let's get started</a>
+  </div>
+</section>
+
+<style>
+  .cta {
+    background: linear-gradient(rgba(10, 36, 99, 0.7), rgba(10, 36, 99, 0.7)), 
+                url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80') 
+                center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 16px;
+    margin: 40px auto;
+    max-width: 1000px;
+  }
+
+  .cta-inner h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .cta-inner p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #f1f1f1;
+  }
+
+  .cta-inner .btn{background: linear-gradient(90deg, var(--primary), var(--primary-2)); color:#0b0f19; border-color: transparent}
+  .cta-inner .btn {
+    
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+
+  .cta-inner .btn:hover {
+    background: var(--primary);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+</style>
+
+
+<footer class="site-footer">
+  <div class="container grid-3">
+    <div>
+      <div class="brand-row">
+        <img src="assets/logo.svg" alt="Nexora Digital logo" class="logo"/>
+        <span class="brand-text">Nexora Digital</span>
+      </div>
+      <p class="muted">Fueling your digital future with data-driven design, SEO, and high-ROI ad campaigns.</p>
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="X">x</a>
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+      </div>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul class="list">
+        <li><a href="services.html#web">Web Design & Development</a></li>
+        <li><a href="services.html#seo">Search Engine Optimization</a></li>
+        <li><a href="services.html#ppc">Google Ads (PPC) Management</a></li>
+        <li><a href="services.html#smm">Social Media Marketing</a></li>
+        <li><a href="services.html#video">Video Editing & Production</a></li>
+        <li><a href="services.html#video">Local Map Optimization</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="list">
+        <li><a href="mailto:nexoradigital20@gmail.com">nexoradigital20@gmail.com</a></li>
+        <li><a href="tel:+923160753829">+92 3160753829</a></li>
+        <li>Mon–Sun · 9:00–18:00 PKT</li>
+        <li>Pakistan · Serving clients worldwide</li>
+      </ul>
+      <a class="btn btn-outline small" href="contact.html">Start a Project</a>
+    </div>
+  </div>
+  <div class="container tiny">
+    <p class="muted">© 2025 Nexora Digital. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

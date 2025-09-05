@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Local Map optimization | Nexora Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="assets/favicon.png" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.svg" alt="Nexora Digital logo" class="logo"/>
+      <span>Nexora Digital</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <div class="nav-item-with-dropdown">
+        <a href="services.html">Services <span class="dropdown-arrow">▼</span></a>
+        <div class="nav-dropdown">
+           <a href="services.html">Web Design & Development</a>
+          <a href="seo.html">Search Engine Optimization</a>
+          <a href="ppc.html">Google Ads (PPC) Management</a>
+          <a href="smm.html">Social Media Marketing</a>
+          <a href="video.html">Video Editing & Production</a>
+          <a href="lmo.html">Local Map Optimization</a>
+        </div>
+      </div>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="#case-studies">Case Studies</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary small cta" href="contact.html">Get a Quote</a>
+    <button class="nav-toggle" aria-label="Open menu" onclick="toggleNav()">☰</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <h1>Local <span class="gradient">Map Optimization</span></h1>
+      <p>Boost Your Business Visibility With Local Maps SEO and Get Found By Customers<span class="gradient">in Your Area. Drive Targeted, High-converting Traffic Directly to Your Doorstep.</span> </p>
+      
+      </div>
+       <div class="hero-card">
+      <div class="card">
+        <h3>Why Choose us</h3>
+        <ul class="checklist">
+          <li>Greater leads and conversions</li>
+          <li>350+ real results</li>
+          <li>Fast communication & deadlines met</li>
+          <li>Global clients · Local care</li>
+        </ul>
+      </div>
+    </div>   
+  </div>
+</section>
+
+
+<!-- Full-width Image Section -->
+ <style>
+/* ABOUT SECTION */
+.about-section {
+  text-align: center;
+  margin: 50px auto;
+  max-width: 1100px;
+}
+
+.about-image img {
+  width: 100%;
+  max-height: 350px;   /* control the height */
+  object-fit: cover;   /* crop instead of stretching */
+  border-radius: 20px; /* rounded corners */
+  display: block;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.about-text {
+  background-color: #0a2463; /* your brand blue */
+  color: white;
+  padding: 60px 20px;
+  border-radius: 0 0 20px 20px; /* matches the image radius at bottom */
+}
+
+.about-text h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 1rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+
+  </style>
+
+<!-- IMAGE + TEXT SECTION -->
+<!-- ABOUT SECTION -->
+<section class="about-section">
+  <!-- Image -->
+  <div class="about-image">
+    <img src="asian.jpg" alt="Team working together">
+  </div>
+
+  <!-- Floating/scrolling news ticker -->
+  <div class="news-ticker">
+    <span>🚀 350+ Real Results  </span>
+    <span>🚀 SEO growth +75% in Q1 · </span>
+    <span>🏆 Won Best Digital Agency Award · </span>
+    <span>📈 3.5x ROI for our latest PPC client</span>
+  </div>
+  <!-- Blue Text Section -->
+  <div class="about-text">
+    <h2>Get Found Locally with Local Maps SEO</h2>
+    <h3>We're also specialists in...<br>
+      social media & content writing
+    </h3>
+    <p>
+     In today’s digital world, when potential customers search for services near them, your business needs to appear in local search results. Local Maps SEO helps ensure your business is easily discoverable on Apple or Google Maps and other map-based search engines. By optimizing your business for local search, you not only increase your visibility but also build trust and credibility within your local community.
+    </p>
+    <p>At Nexora Digital, we specialize in Local Maps SEO to help you stand out in your area and connect with local customers who are actively searching for the services you offer. Whether you’re a restaurant, a retail store, or a service-based business, we can help you appear at the top of Google or Apple Maps search results. </p>
+  </div>
+</section>
+
+
+<style>
+/* READY TO LAUNCH SECTION STYLES */
+.ready-to-launch {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  padding: 80px 0;
+  text-align: center;
+  color: white;
+}
+
+.launch-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.launch-content h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  line-height: 1.2;
+  color:var(--primary);
+}
+
+.launch-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 35px;
+  opacity: 0.95;
+}
+
+/*.launch-content .btn {
+  font-size: 1.1rem;
+  padding: 15px 40px;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.launch-content .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}*/
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .ready-to-launch {
+    padding: 60px 0;
+  }
+  
+  .launch-content h2 {
+    font-size: 2rem;
+  }
+  
+  .launch-content p {
+    font-size: 1rem;
+  }
+}
+</style>
+
+
+<section class="ready-to-launch">
+  <div class="container">
+    <div class="launch-content">
+      <p>Start Getting Found Locally Today</p>
+      <h2>Elevate your Local Maps online presence</h2>
+      <p>To help your business succeed in local search rankings and drive meaningful traffic, we offer a range of tailored Local Maps SEO services. Our comprehensive approach ensures your business stands out on popular map platforms like Google Maps and Apple Maps, and helps you engage with your local audience effectively.</p>
+    </div>
+  </div>
+</section>
+<section class="services" id="services">
+  <div class="container">
+    <div class="grid-3 cards">
+      <a class="card link" href="contact.html">
+        <i class="fas fa-search-plus"></i>
+        <h3>Google My Business Optimization</h3>
+        <p> A well-optimized Google My Business (GMB) listing is crucial for local visibility. We ensure your GMB profile is fully optimized with accurate business information, including address, hours, services, and categories. We also focus on enhancing your GMB profile with high-quality photos, posts, and accurate business descriptions, making your business more appealing and visible to local customers.</p>
+        <span class="link-arrow">Discover</span>
+      </a>
+      
+      <a class="card link" href="contact.html">
+        <i class="fas fa-file-alt"></i>
+        <h3>Apple Maps Optimization</h3>
+        <p> With an increasing number of users turning to Apple Maps for navigation, it's essential for your business to be easily discoverable on this platform. We optimize your Apple Maps listing with accurate business information, photos, and relevant details. This ensures your business shows up when local customers are searching on Apple devices, helping to expand your reach and improve local visibility.</p>
+        <span class="link-arrow">Discover</span>
+      </a>
+      
+      <a class="card link" href="contact.html">
+        <i class="fas fa-cogs"></i>
+        <h3>Local Keyword Research & Optimization</h3>
+        <p> Targeting the right local keywords is essential for improving your local search rankings. We conduct in-depth keyword research to identify the most relevant and high-converting local search terms for your business. We then optimize your website, content, and Google My Business profile to rank higher for these targeted keywords, helping your business appear at the top of local search results. </p>
+        <span class="link-arrow">Discover</span>
+      </a>
+      
+      <a class="card link" href="contact.html">
+        <i class="fas fa-chart-line"></i>
+        <h3>Local Link Building & Citations</h3>
+        <p>Building authoritative local backlinks and citations is vital for strengthening your online presence. We work to secure high-quality, location-specific backlinks from local businesses, news outlets, and directories. These citations help increase your domain authority and improve your rankings in local search results, making your business more visible to your community.</p>
+        <span class="link-arrow">Discover</span>
+      </a>
+      
+      <a class="card link" href="contact.html">
+        <i class="fas fa-external-link-alt"></i>
+        <h3>Reputation Management</h3>
+        <p>Positive customer reviews are a major factor in local search rankings and customer trust. We help you encourage reviews from satisfied customers and manage your online reputation. Our strategy includes responding to reviews, addressing negative feedback professionally, and leveraging positive reviews to enhance your local SEO and build trust with new customers.</p>
+        <span class="link-arrow">Discover</span>
+      </a>
+      
+      <a class="card link" href="contact.html">
+        <i class="fas fa-pencil-alt"></i>
+        <h3>Performance Reporting</h3>
+        <p>We continuously monitor and track your Local Maps SEO performance to ensure that your business stays visible and competitive. Using SEO Metrics, a third-party reporting system, we provide detailed insights into your rankings, website traffic, and customer engagement. This transparent and data-driven approach allows us to track the effectiveness of your local SEO efforts and adjust strategies accordingly to maximize results.</p>
+        <span class="link-arrow">Discover</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Icon styles for services section */
+  .services .card {
+    position: relative;
+    padding-top: 60px; /* Make room for the icon */
+  }
+
+  .services .card i {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 2rem;
+    color: #2196F3; /* Match your brand color */
+    background: #e3f2fd;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+  }
+
+  .services .card:hover i {
+    background: #2196F3;
+    color: white;
+    transform: scale(1.1);
+  }
+</style>
+
+<section class="media-section">
+  <div class="container">
+    <!-- Left side: Image -->
+    <div class="media-item">
+      <img src="max.jpg" 
+           alt="Business People" />
+    </div>
+
+    <!-- Right side: Video -->
+    <div class="media-item">
+     
+     <!-- <video controls>
+        <source src="business.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>-->
+      <img src="google.jpg" 
+           alt="Business People" />
+    </div>
+  </div>
+</section>
+
+<section class="ready-section">
+  <div class="container">
+    
+    <!-- Left Side: Text + Images + FAQs -->
+    <div class="left-content">
+      <h2>Your Frequently Asked Questions</h2>
+      <p>At Nexora Digital, we understand that Local Maps SEO can be a complex process. That’s why we’ve compiled a list of frequently asked questions to help you better understand how our services work and how we can help your business grow. If you have any other questions, feel free to reach out to us directly!</p>
+      
+          
+       
+      <div class="images">
+        <img src="a-seo.avif" alt="Marketing">
+        <img src="on.jpg" alt="Strategy">
+      </div>
+
+      <div class="faqs" id="faq">
+        <h2>Clear Your Doubts with FAQs</h2>
+        <div class="faq" onclick="toggleFAQ(this)">
+          <h4>What is Local Map SEO and why is it important for my business?</h4>
+          <p>Local Maps SEO focuses on optimizing your business’s online presence for location-based searches, particularly on map platforms like Google Maps and Apple Maps. It’s crucial because most customers use these platforms to find businesses near them. Optimizing your listings ensures your business appears in local search results, increasing visibility, credibility, and the potential for higher foot traffic and conversions.</p>
+        </div>
+        <div class="faq" onclick="toggleFAQ(this)">
+          <h4>How does Google My Business optimization impact my local rankings?</h4>
+          <p>Google My Business (GMB) is one of the most important factors in local SEO. By optimizing your GMB profile, you ensure that search engines have accurate and complete information about your business, such as your location, contact details, hours of operation, and services. A well-optimized GMB profile increases your chances of appearing in the local 3-pack, the prominent section of Google search results that displays businesses near the user’s location.</p>
+        </div>
+        <div class="faq" onclick="toggleFAQ(this)">
+          <h4>How long does it take to see results from Local Maps SEO?</h4>
+          <p> The time it takes to see significant results from Local Maps SEO can vary depending on factors like competition, your business’s current online presence, and the effectiveness of the strategies implemented. Typically, businesses begin to see noticeable improvements in local rankings and traffic within 3 to 6 months. However, SEO is an ongoing process, and we continue to refine strategies to ensure long-term success and growth.</p>
+        </div>
+        <div class="faq" onclick="toggleFAQ(this)">
+          <h4>Do you offer services for Apple Maps and ChatGPT Local Search optimization?</h4>
+          <p> Yes, we offer services for Apple Maps optimization to help your business get noticed by Apple device users. Our team ensures that your business listing is accurate and optimized on Apple Maps, increasing visibility within your local market.</p>
+
+<p>As for ChatGPT Local Search optimization, while ChatGPT is primarily an AI-driven conversational tool, we focus on enhancing your website’s content to ensure it aligns with search engine optimization (SEO) best practices, including optimizing for AI-driven searches. By improving your content’s relevance, structure, and visibility, we ensure your business is optimized for future trends in AI-based search technologies.</p>
+        </div>
+         <div class="faq" onclick="toggleFAQ(this)">
+          <h4>How do you track the success of Local Maps SEO campaigns?</h4>
+          <p>We use SEO Metrics, a third-party reporting system, to track the performance of your Local Maps SEO campaigns. This tool allows us to monitor key metrics such as rankings, traffic, customer interactions, and overall engagement. We provide transparent, detailed reports that show you exactly how your business is performing and where we can make improvements to drive even better results. </p>
+        </div>
+
+        
+      </div>
+    </div>
+      <!-- Right Side: Contact Form -->
+  
+  <!-- Local Maps Optimization Portfolio Section -->
+<div class="local-seo-portfolio">
+  <h3>Local Maps Excellence</h3>
+  
+  <div class="local-seo-services">
+    <div class="service">
+      <i class="fas fa-store"></i>
+      <h4>GMB Optimization</h4>
+      <p>Maximizing your Google My Business visibility</p>
+    </div>
+    <div class="service">
+      <i class="fab fa-apple"></i>
+      <h4>Apple Maps</h4>
+      <p>Optimizing presence on Apple mapping services</p>
+    </div>
+    <div class="service">
+      <i class="fas fa-search-location"></i>
+      <h4>Local Keywords</h4>
+      <p>Targeting location-specific search terms</p>
+    </div>
+    <div class="service">
+      <i class="fas fa-star"></i>
+      <h4>Review Management</h4>
+      <p>Building and maintaining positive reputation</p>
+    </div>
+  </div>
+  
+  <h4 class="portfolio-title">Local SEO Success Stories</h4>
+  <div class="portfolio-gallery">
+    <div class="portfolio-item">
+      <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Local Business Visibility">
+      <div class="overlay">
+        <div class="overlay-text">Local Visibility: +325%</div>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Google Maps Ranking">
+      <div class="overlay">
+        <div class="overlay-text">Map Pack Rankings: Top 3</div>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <img src="https://images.unsplash.com/photo-1560472355-536de3962603?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Local Reviews">
+      <div class="overlay">
+        <div class="overlay-text">Review Growth: +180%</div>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Local Citations">
+      <div class="overlay">
+        <div class="overlay-text">Citations: 250+ Directories</div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="local-seo-badges">
+    <span class="badge">GMB Optimization</span>
+    <span class="badge">Apple Maps</span>
+    <span class="badge">Local Citations</span>
+    <span class="badge">Review Management</span>
+    <span class="badge">NAP Consistency</span>
+    <span class="badge">Local Link Building</span>
+    <span class="badge">Geo-Targeting</span>
+  </div>
+</div>
+  </div>
+</section>
+<style>
+  /* Local SEO Portfolio Styles */
+  .local-seo-portfolio {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  }
+  
+  .local-seo-portfolio h3 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+  }
+  
+  .local-seo-services {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .local-seo-services .service {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .local-seo-services .service:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+  
+  .local-seo-services .service i {
+    font-size: 2rem;
+    color: #2196F3;
+    margin-bottom: 10px;
+  }
+  
+  .local-seo-services .service h4 {
+    color: #2c3e50;
+    margin-bottom: 8px;
+    font-size: 1rem;
+  }
+  
+  .local-seo-services .service p {
+    color: #666;
+    font-size: 0.85rem;
+  }
+  
+  .portfolio-title {
+    text-align: center;
+    margin: 20px 0 15px;
+    color: #2c3e50;
+  }
+  
+  .portfolio-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+  
+  .portfolio-item {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 120px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  }
+  
+  .portfolio-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+  
+  .portfolio-item:hover img {
+    transform: scale(1.1);
+  }
+  
+  .portfolio-item .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(33, 150, 243, 0.85);
+    overflow: hidden;
+    width: 100%;
+    height: 0;
+    transition: height 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .portfolio-item:hover .overlay {
+    height: 100%;
+  }
+  
+  .overlay-text {
+    color: white;
+    font-weight: 500;
+    text-align: center;
+  }
+  
+  .local-seo-badges {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+  }
+  
+  .local-seo-badges .badge {
+    background: #e3f2fd;
+    color: #2196F3;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .local-seo-services {
+      grid-template-columns: 1fr;
+    }
+    
+    .portfolio-gallery {
+      grid-template-columns: 1fr;
+    }
+    
+    .local-seo-badges {
+      gap: 8px;
+    }
+    
+    .local-seo-badges .badge {
+      font-size: 0.7rem;
+      padding: 5px 10px;
+    }
+  }
+</style>
+
+<script>
+  // Add Font Awesome for icons (if not already added)
+  if (!document.querySelector('link[href*="font-awesome"]')) {
+    document.head.innerHTML += '<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">';
+  }
+</script>
+  
+
+  
+
+
+<section class="case-studies" id="case-studies">
+  <div class="container">
+    <div class="section-head">
+      <h2>Proven Success</h2>
+      <p class="muted">Real outcomes from real clients.Explore our proven success, demonstrating our ability to deliver real results. From driving more website traffic and generating quality leads to boosting brand awareness and increasing sales, we’re dedicated to data-driven strategies that achieve tangible growth</p>
+    </div>
+    <div class="grid-3 cards">
+      <div class="card">
+        <div class="tag">SEO</div>
+        <h3>+78% Organic Leads</h3>
+        <p>Nexora Digital's experties led to a 300% increase in qualified leads and a 50% reduction in customer acquistion costs. Their data driven 
+          strategies and personalized approach have been invaluable in helping us scale our business efficiently. The team's professionalism
+          and dedication make them a trusted partner.
+        </p>
+        <span>- Sarah Johson- VP of Marketing, TechBridge Solutionz</span><br><br>
+        <a class="link" href="#">Read case study</a>
+      </div>
+      <div class="card">
+        <div class="tag">PPC</div>
+        <h3>3.2× ROAS</h3>
+        <p>Thanks to Nexora, we achieved a 200% increase in online sales and a 150% growth in repeat customers within 
+          six months. Their innovative campaigns and committment to excellence have been transformative for our
+        brand.We highly recommend their services. </p>
+        <span>- David Chen- CEO, justAutos</span><br><br>
+        <a class="link" href="#">Read case study</a>
+      </div>
+      <div class="card">
+        <div class="tag">Web</div>
+        <h3>+42% Conversion Rate</h3>
+        <p>With Nexora Digital's support. our mobile app downloads soared by 400%, and user engagement increased by 250%.
+          Their proactive strategies and expert insights helped us achieve milestones we never thought possible.
+          They're a true game changer for startups.
+        </p>
+        <span>- Amanda Perez- Co-Founder, Danny's Desk & Chairs</span><br><br>
+        <a class="link" href="#">Read case study</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head">
+      <h2>Real Reviews by Real Clients</h2>
+      <p class="muted">Nexora Digital is honored to be recognized as one of the top digital marketing agencies in the industry.</p>
+      <p>We’ve received numerous accolades, including awards from leading platforms like Clutch and Tech Behemoths, for our outstanding work in web design, SEO, and digital marketing.</p>
+    </div>
+
+    <div class="reviews-marquee">
+      <div class="marquee-track">
+        <!-- Repeat these cards to make the movement continuous -->
+        <div class="review-card">
+          <p>Nexora transformed our inbound pipeline within weeks.Nexora developed a custom mobile app for our startup that perfectly aligns with our brand and has been a hit with our users.</p>
+          <span>- A.Michael Roberts</span>
+        </div>
+        <div class="review-card">
+          <p>Nexora digital created a tailored social media marketing strategy for us, boosting engagementand improving our brand's visibility across platforms.</p>
+          <span>- Olivia Turner</span>
+        </div>
+        <div class="review-card">
+          <p>After working with Nexora to redesign our website and improve our SEO, we've seen a significant increase in traffic and customer inquiries.</p>
+          <span>- James Carter</span>
+        </div>
+        <div class="review-card">
+          <p>“Their SEO boosted our visibility by 300% in 3 months.”</p>
+          <span>- F. Noor · E-commerce Owner</span>
+        </div>
+        <div class="review-card">
+          <p>“Professional, creative, and results-driven. Highly recommended!”</p>
+          <span>- R. Zain · Director, Agency</span>
+        </div>
+        <div class="review-card">
+          <p>“Our Google Ads ROI doubled after working with Nexora.”</p>
+          <span>- H. Jamil · Startup Founder</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  
+
+  <section class="cta">
+  <div class="container cta-inner">
+    <h2>Ready to Start?</h2>
+    <p>Let’s turn your ideas into results — connect with us today and discover how Nexora Digital can accelerate your growth.</p>
+    <a class="btn btn-primary" href="contact.html">Let's Start together!</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container grid-3">
+    <div>
+      <div class="brand-row">
+        <img src="assets/logo.svg" alt="Nexora Digital logo" class="logo"/>
+        <span class="brand-text">Nexora Digital</span>
+      </div>
+      <p class="muted">Fueling your digital future with data-driven design, SEO, and high-ROI ad campaigns.</p>
+      <div class="socials">
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="X">x</a>
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+      </div>
+    </div>
+    <div>
+      <h4>Services</h4>
+      <ul class="list">
+        <li><a href="services.html#web">Web Design & Development</a></li>
+        <li><a href="services.html#seo">Search Engine Optimization</a></li>
+        <li><a href="services.html#ppc">Google Ads (PPC) Management</a></li>
+        <li><a href="services.html#smm">Social Media Marketing</a></li>
+        <li><a href="services.html#video">Video Editing & Production</a></li>
+         <li><a href="services.html#video">Local Map Optimization</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="list">
+        <li><a href="mailto:nexoradigital20@gmail.com">nexoradigital20@gmail.com</a></li>
+        <li><a href="tel:+923160753829">+92 316 0753829</a></li>
+        <li>Mon–Sun · 9:00–18:00 PKT</li>
+        <li>Pakistan · Serving clients worldwide</li>
+      </ul>
+      <a class="btn btn-outline small" href="contact.html">Start a Project</a>
+    </div>
+  </div>
+  <div class="container tiny">
+    <p class="muted">© 2025 Nexora Digital. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Mobile dropdown functionality
+  document.addEventListener('DOMContentLoaded', function() {
+    const servicesItem = document.querySelector('.nav-item-with-dropdown');
+    const servicesLink = servicesItem.querySelector('a');
+    
+    // Add click handler for mobile
+    servicesLink.addEventListener('click', function(e) {
+      if (window.innerWidth <= 768) {
+        e.preventDefault();
+        servicesItem.classList.toggle('active');
+      }
+    });
+  });
+</script>
+</body>
+</html>
